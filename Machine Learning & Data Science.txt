@@ -1,0 +1,24 @@
+A. Zero-Shot
+
+You are a Lead Data Scientist. I am building a classification model for a dataset with high dimensionality and 
+a mix of categorical and continuous variables. Compare the structural trade-offs between using a Random Forest
+classifier versus a Support Vector Machine (SVM) for this specific scenario. Structure your response comparing
+training time, interpretability, and handling of non-linear boundaries.
+
+B.Few-Shot
+
+Recommend the appropriate machine learning algorithm based on the given dataset constraints and project
+requirements.
+
+Scenario: We need to predict customer churn. The dataset is extremely large, has many missing values, and we
+need to understand the feature importance to report back to the marketing team.
+Recommendation: Random Forest. It natively handles missing values well, scales decently to large datasets, and 
+provides clear feature importance metrics for stakeholders.
+
+Scenario: We are doing basic text classification on a small dataset of emails to flag spam. We need a baseline model 
+that is incredibly fast to train and relies on probability.
+Recommendation: Gaussian Naive Bayes (GaussianNB). It is highly efficient for text classification baselines and 
+calculates probabilities based on Bayes' theorem.
+
+Scenario: We have a small dataset with clear margins of separation but highly complex, non-linear relationships
+between features. Training time is not an issue, but accuracy is paramount.

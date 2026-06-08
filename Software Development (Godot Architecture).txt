@@ -1,0 +1,29 @@
+A. Zero-Shot
+
+Act as a Lead Game Programmer. Outline a strict naming convention and folder structure for managing a
+medium-sized project in the Godot engine. Your rules must cover how to separate scenes, scripts, and assets,
+and detail the best practices for node hierarchy management to prevent scene tree clutter.
+
+B.Few-Shot
+
+Write GDScript code snippets for common game mechanics based on the requested behavior.
+Request: How do I dynamically spawn an enemy in the scene?
+
+Code:
+    var enemy_scene = preload("res://Enemy.tscn")
+    func spawn_enemy(spawn_position):
+        var enemy_instance = enemy_scene.instantiate()
+        enemy_instance.position = spawn_position
+        add_child(enemy_instance)
+
+Request: How do I emit a custom signal when player health reaches zero?
+
+Code:
+    signal player_died
+    var health = 100
+    func take_damage(amount):
+        health -= amount
+      if health <= 0:
+         player_died.emit()
+
+Request: How do I cleanly load the next level scene using the SceneTree?

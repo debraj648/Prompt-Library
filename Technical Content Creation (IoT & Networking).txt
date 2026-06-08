@@ -1,0 +1,20 @@
+A. Zero-Shot
+
+Write a 400-word technical blog post introduction about "Implementing Edge Computing in Industrial IoT Networks."
+Target an audience of senior network engineers. Include the concepts of latency reduction, local data processing, 
+and bandwidth optimization. Use a professional, authoritative tone and strictly format the output using Markdown
+headings and bullet points.
+
+B.Few-Shot
+
+Generate highly technical, SEO-optimized blog titles and meta descriptions based on the core engineering topic.
+
+Topic: IPv6 Transition in Enterprise Networks
+Title: Migrating to IPv6: Strategies for Enterprise Network Architecture
+Meta Description: A comprehensive guide for network engineers on migrating legacy infrastructure to IPv6, minimizing downtime, and ensuring protocol compatibility.
+
+Topic: Microservices Architecture
+Title: Decoupling Monoliths: Best Practices for Microservices Deployment
+Meta Description: Learn how to architect, deploy, and scale microservices using containerization, focusing on fault tolerance and API gateway integration.
+
+Topic: Securing IoT Sensor Networks

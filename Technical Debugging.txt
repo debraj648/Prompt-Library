@@ -1,0 +1,26 @@
+A.Zero-Shot
+
+Act as a Senior Hardware Engineer. I am writing a 4-to-2 priority encoder in Verilog, 
+but my output is resolving to 'X' (unknown) during simulation when multiple inputs are 
+high simultaneously. Explain the most likely cause of this race condition or logic flaw, 
+and provide a corrected Verilog code block using a structured always block with if-else
+or case statements.
+
+B.Few-Shot
+
+You are an automated code review assistant for digital logic design. Analyze the provided Verilog snippets, 
+identify the bug, and provide the corrected code.
+
+Code: > ```verilog
+assign out = (en == 1) ? a : 1'bz;
+assign out = (en == 0) ? b : 1'bz;
+
+**Corrected:**
+```verilog
+assign out = (en == 1) ? a : b;
+Explanation: Driving the same wire (out) with multiple continuous assignments can cause simulation conflicts. Use a single conditional assignment.
+
+Code:
+        always @(posedge clk) begin
+       q = d;
+       end

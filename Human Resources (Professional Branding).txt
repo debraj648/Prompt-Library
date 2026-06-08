@@ -1,0 +1,24 @@
+A.Zero-Shot
+
+Act as an Executive Technical Recruiter. Write a compelling, 3-sentence LinkedIn summary for a Computer Science
+Engineering student. The summary should highlight a strong academic foundation, hands-on experience building
+machine learning projects, and an active pursuit of summer research fellowships. Focus on impact and technical
+curiosity.
+
+B.Few-Shot
+
+B. Few-Shot
+You Input (Prompt):
+Transform basic job duties into impact-driven resume bullet points using the XYZ formula (Accomplished [X] as
+ measured by [Y], by doing [Z]).
+
+Basic: Fixed bugs in the database.
+Impact: Reduced data retrieval latency by 15% (Y) through the optimization of SQL query indexing (Z), improving
+ overall application performance (X).
+
+Basic: Made a game level.
+Impact: Enhanced player retention (X) by designing and implementing a dynamic procedural level generator (Z), 
+resulting in a 20% increase in average session length (Y).
+
+Basic: Built a machine learning model to classify images.
+Impact:
